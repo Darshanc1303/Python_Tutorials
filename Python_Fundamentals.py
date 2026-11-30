@@ -258,7 +258,139 @@ else:
 
 # Loops:     
 
-# Robot Sensor Monitoring System:                             
+# Robot Sensor Monitoring System:
+sensor_data = [45,30,18,12,50,60]
+# 1. For loop:
+print("Reading sensor data:")
+for distance in sensor_data:
+    print("Distance:",distance,"cm")
+# 2. Range function:
+print("\nRobot movement steps:")
+for step in range(1,6):
+    print("Robot movement Step:",step)  
+# 3. While loop:
+battery = 100
+while battery > 0:
+    print("Battery:",battery,"%")
+    battery -= 25
+print("Battery empty")
+# 4. Break statement:
+print("\nEmergency obstacle detection:")
+for distance in sensor_data:
+    if distance < 15:
+        print("Emergency stop at:",distance,"cm")
+        break
+# 5. Continue statement:
+print("\nValid sensor readings:")
+for distance in sensor_data:
+    if distance < 15:
+        continue
+    print(distance)
+# 6. Nested loops:
+print("\nMultiple robot sensors:")
+robots = ["Robot A","Robot B"]
+sensors = ["Ultrasonic","Infrared","Lidar"]
+for robot in robots:
+    for sensor in sensors:
+        print(robot,"using", sensor) 
+# 7. Enumerate:
+print("\nSensor numbers:")
+for index, value in enumerate(sensor_data):
+    print("Sensor",index + 1,"=",value)
+# 8. Zip
+temperatures = [30, 32, 29, 35, 31]
+for distance, temperature in zip(sensor_data, temperatures):
+    print("Distance:",distance, "Temperature:",temperature)
+# 9. Pass statement:
+for sensor in sensors:
+    if sensor == "Lidar":
+        pass       # Add Lidar processing later
+    else:
+        print("processing:",sensor)
+# 10. Find average sensor reading 
+total = 0
+for value in sensor_data:
+    total += value
+average = total / len(sensor_data)
+print("Average distance:",average,"cm")        
+
+# Functions:
+
+# Robot Control System Using Functions:
+# 1. Basic Function:
+def start_robot():
+    print("Robot started.")
+start_robot()
+# 2. Function with Parameters:  
+def move_robot(direction):
+    print("Robot moving:",direction)
+move_robot("Forward")
+# 3. Function with return:
+def calculate_distance(speed, time):
+    distance = speed * time
+    return distance
+result = calculate_distance(5, 10)
+print("Distance traveled:",result,"meters")
+# 4. Default arguments:
+def set_speed(speed=5):
+    print("Robot speed set to:",speed,"m/s")
+set_speed()
+set_speed(10)
+# 5. Keyword arguments:
+def robot_status(name, battery):
+    print(name, "Battery: ", battery)
+robot_status(name = "Robot A", battery = 85)
+# 6. Positional arguments:
+def calculate_power(voltage, current):
+    return voltage * current
+power = calculate_power(12, 2)
+print("Motor power: ", power, "W")
+# 7. *args - Multiple arguments:
+def calculate_average(*readings):
+    return sum(readings) / len(readings)
+average = calculate_average(20, 30, 40, 50)
+print("Average sensor reading:",average) 
+# 8. **kwargs - Multiple keyword arguments:
+def robot_config(**settings):
+    for key, value in settings.items():
+        print(key, ":", value)
+robot_config(
+    speed = 10,
+    mode = "AUTO",
+    battery = 90,
+    sensor = "Lidar"
+)        
+# 9. Lambda function:
+square = lambda number: number ** 2
+print("Square:",square(5))
+# 10. Local & global scope:
+robot_name = "Autonomous Robot"
+def show_robot():
+    local_speed = 10
+    print(robot_name)
+    print("Speed:",local_speed,"m/s")
+show_robot()
+# 11. Recursive function:
+def countdown(number):
+    if number <= 0:
+        print("Robot stopped.")
+        return
+    print("Countdown:",number)
+    countdown(number - 1)
+countdown(5)
+# 12. Robotics application - Obstacle decision function:
+def obstacle_decision(distance):
+    if distance < 15:
+        return "STOP"
+    elif distance < 40:
+        return "SLOW DOWN"
+    else:
+        return "MOVE FORWARD"
+decision = obstacle_decision(25)
+print("Robot Decision:",decision)                
+
+
+
                       
 
 

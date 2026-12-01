@@ -387,12 +387,130 @@ def obstacle_decision(distance):
     else:
         return "MOVE FORWARD"
 decision = obstacle_decision(25)
-print("Robot Decision:",decision)                
+print("Robot Decision:",decision)  
 
+# Lists:
+marks = [85, 90, 78, 92, 88]
+print(marks)
+print(type(marks))
+print(marks[0])
+print(marks[1])
+print(marks[2])
+print(marks[3])
+print(marks[4])
+print(len(marks))
+student = ["Darshan",98.0 ,19, "Davangere"]
+print(student)
+print(student[3])
+# List slicing:
+marks = [85, 90, 78, 92, 88]
+print(marks[1:3])
+print(marks[:2])
+print(marks[1:])
+print(marks[1:len(marks)])
+print(marks[-3:-1])
+# List Methods:
+list = [2, 1, 5]
+list.append(4)
+print(list)
+list.sort()
+print(list)
+list.sort(reverse = True)
+print(list)
+list.reverse()
+print(list)
+list.insert(3, 5)
+print(list)
+list.copy()
+print(list)
+list = [2, 1, 3, 1]
+list.remove(1)
+print(list)    
+list = [2, 1, 3, 1]
+list.pop(2)
+print(list)
 
+# Tuples:
+tup = (2, 1, 3, 1)
+print(tup)
+print(type(tup))
+print(tup[0])
+print(tup[1])
+print(tup[2])
+print(tup[3])
+print(tup[1:3])
+tup = ()
+print(tup)
+print(type(tup))
+tup = (2,)
+print(tup)  
+print(type(tup))
+# Tuples Methods:
+tup = (2, 1, 3, 1)
+print(tup.index(1))
+print(tup.count(1))
 
-                      
+# Dictionary:
+info = {
+    "key" : "value",
+    "name" : "Darshan",
+    "learning" : "coding",
+}
+print(info)
+print(type(info))
+info["name"] = "Chethan"
+print(info)
+null_dict = {}
+null_dict["name"] = "Darshan"
+print(null_dict)
+# Nested Dictionaries:
+Student = {
+    "name" : "Rohit",
+    "Subjects" : {
+        "phy" : 99,
+        "chem" : 90,
+        "math" : 99,
+        }
+}
+print(Student)
+print(Student["Subjects"])
+print(Student["Subjects"]["math"])
+# Dictionary methods:
+print(Student.keys())
+print(list(Student.keys()))
+print(len(Student.keys()))
+print(Student.values())
+print(Student.items())
+Student.get("key")
+print(Student)
+Student.update(total_marks = 288)
+print(Student)
 
+# Sets:
+collection = {1, 2, 2, 3, 3, 4, "hello", "hello", "world", 5}
+print(collection)
+print(type(collection))
+print(len(collection))
+collection = set()
+print(type(collection))
+# Set Methods:
+collection = set()
+collection.add(1)
+collection.add(2)
+collection.add(2)
+collection.add("Darshan")
+collection.add((1, 2, 3))
+print(collection)
+collection.remove(2)
+print(collection)
+collection.clear()
+print(len(collection))
+collection = {"hello", "hello", "world"}
+print(collection.pop())
+print(collection.pop())
+set1 = {1, 2, 3}
+set2 = {2, 3, 4}
+print(set1.union(set2))
+print(set1.intersection(set2))
 
-
-
+ 

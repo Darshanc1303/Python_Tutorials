@@ -97,4 +97,70 @@ class Motor:
             print("speed too high!")        
 
 
-# Exception Handling:            
+# File Handling:
+file = open("robot.txt","r")
+file = open("robot.txt", "w")
+file.write("Robot Name: Autonomous Robot\n")
+file.write("Speed: 50\n")
+file.write("Battery: 90%\n")
+file.close()
+print("Robot information saved")
+
+file = open("robot.txt", "r")
+data = file.read()
+print(data)
+file.close()
+
+file = open("sensor.txt", "a")
+file.write("Distance: 25 cm\n")
+file.write("Distance: 30 cm\n")
+file.write("Distance: 15 cm\n")
+file.close()
+print("Sensor data added")
+
+with open("robot.txt", "w") as file:       # with open() over manually opening & closing files
+    file.write("Robot status: Active\n")
+    file.write("Battery: 85%\n")
+with open("robot.txt", "r") as file:
+    data = file.read()
+    print(data)   
+
+import csv     # csv-comma separated values. csv files commonly used to store sensor readings & machine learning datasets
+with open("robot_data.csv", "w", newline="") as file:
+    write = csv.writer(file)
+    write.writerow(["Distance", "Temperature", "Speed"])
+    write.writerow([10, 25, 20])
+    write.writerow([20, 28, 40])
+    write.writerow([30, 30, 60])
+print("csv dataset created")
+
+import csv
+with open("robot_data.csv", "r") as file:
+    reader = csv.reader(file)
+    for row in reader:
+        print(row)
+
+import json  # json-javascript oject notation. commonly used for storing robot configurations & structured data
+robot = {
+    "name": "Autonomous Robot",
+    "speed": 50,
+    "battery": 90,
+    "sensor": "ultrasonic"
+}
+with open("robot.json", "w") as file:
+    json.dump(robot, file, indent = 4)
+print("Robot configuration saved")
+
+import json
+with open("robot.json", "r") as file:
+    data = json.load(file)
+print("Robot:", data["name"])
+print("speed:", data["speed"])
+print("Battery:", data["battery"])    
+
+with open("camera.jpg", "rb") as source:
+    image_data = source.read()
+with open("camera_copy.jpg", "wb") as destination:
+    destination.write(image_data) 
+print("Image copied successfully")       
+      

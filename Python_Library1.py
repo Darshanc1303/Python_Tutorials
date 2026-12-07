@@ -1,0 +1,103 @@
+# Numpy:
+import numpy as np
+arr = np.array([1, 2, 3, 4, 5])
+arr.ndim
+print(arr.ndim)
+print(arr)
+arr = np.array(34)
+print(arr.ndim)
+a = np.array([])
+print(a.ndim)
+a = np.array([[[[]]]])
+print(a.ndim)
+print(a.shape)
+range = np.arange(1, 10)
+print(range)
+range = np.arange(1, 10, 2)
+print(range)
+arr = np.linspace(0, 1, 5) # start,stop,no.of values b/w them
+print(arr)
+# Logarithmic scale array:
+arr = np.logspace(1, 3, 3)
+print(arr)
+arr = np.logspace(1, 3, 2)
+print(arr)
+# Array full of zeros:
+arr = np.zeros(5)
+print(arr)
+arr = np.zeros([2, 3])
+print(arr)
+arr = np.ones([4, 2], dtype = int)
+print(arr)
+# Create an array full of any value:
+arr = np.full(10, 2)
+print(arr)
+arr = np.full([2, 4], 7)
+print(arr)
+# Uninitialized array:
+arr = np.empty([3, 2])
+print(arr)
+# Random floats(0 to 1):
+arr = np.random.rand(10)
+print(arr)
+arr = np.random.rand(2, 3)
+print(arr)
+# Random floats from std. normal distribution:
+arr = np.random.randn(2, 3)
+print(arr)
+# Random integers:
+arr = np.random.randint(10, 100)
+print(arr)
+arr = np.random.randint(10, 100, size = (2, 3))
+print(arr)
+# Numpy data types & type casting:
+arr = np.array([1, 2, 3.1, 4.5])
+print(arr)
+print(type(arr))
+lst = ["string", 1, 2, 5.6]
+arr = np.array(lst)
+print(arr)
+arr = np.array([1, 2, 3, 4], dtype = np.float64)
+print(arr.dtype)
+arr = np.array([1, 2, 3])
+print(arr.dtype)
+new_arr = arr.astype(np.float64)
+print(new_arr)
+print(new_arr.dtype)
+new_arr2 = new_arr.astype(np.int64)
+print(new_arr2)
+arr = np.array([[1, 2, 3], [4, 5, 6]])
+print(arr)
+print(arr.ndim)
+print(arr.shape)
+print(arr.size)
+print(arr.itemsize)
+# Array reshape:
+arr = np.array([1, 2, 3, 4, 5, 6])
+reshaped = arr.reshape(2, 3)
+print(reshaped)
+reshape2 = reshaped.reshape(3, 2)
+print(reshape2)
+# Ravel : convert 1D array
+ravel = reshape2.ravel()
+print(ravel)
+ravel[0] = 100
+print(ravel)
+print(reshape2)
+# Flatten : convert 1D array returns a copy of the array
+flat = reshape2.flatten()
+print(flat)
+flat[0] = 1
+print(flat)
+print(reshape2)
+# Arithmetic operations on arrays:
+a = np.array([1, 2, 3])
+b = np.array([4, 5, 6])
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+print(a ** 2)
+print(a // b)
+print(b // a)
+print(b % a)

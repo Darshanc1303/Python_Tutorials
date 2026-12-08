@@ -1,9 +1,0 @@
-Distance: 25 cm
-Distance: 30 cm
-Distance: 15 cm
-Distance: 25 cm
-Distance: 30 cm
-Distance: 15 cm
-Distance: 25 cm
-Distance: 30 cm
-Distance: 15 cm

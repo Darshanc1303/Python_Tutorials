@@ -1,0 +1,6 @@
+{
+    "name": "Autonomous Robot",
+    "speed": 50,
+    "battery": 90,
+    "sensor": "ultrasonic"
+}

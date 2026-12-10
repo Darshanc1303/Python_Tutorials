@@ -1,2 +1,0 @@
-Robot status: Active
-Battery: 85%
